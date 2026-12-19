@@ -1,0 +1,49 @@
+\clearpage
+\section{A density with room on both sides}
+Rotate so $c=(p,0)$ with $p>0$. Write
+\[
+ \gamma=\kappa^2-p^2,\quad B=p^2/\gamma,\quad A=256(1+B)^2,\quad
+ R=\sqrt{A/\gamma},\quad P=pR,\quad K=\kappa R.
+\]
+Thus $K^2-P^2=A$ and $P^2=AB$. We work in $\B=\{|x|<1\}$ at the
+scaled frequencies. For a compactly supported integrable density $f$ define
+$\F f(z)=\int f(x)e^{\ii x\cdot z}\dd x$. Set
+\begin{equation}\label{L}
+ \LL=(\Delta+A)^2+4P^2\partial_1^2
+     =Q_+Q_-,\qquad Q_\pm=\Delta+A\pm 2\ii P\partial_1.
+\end{equation}
+On $e^{\ii x\cdot z}$ the two factors give $K^2-(z\pm P e_1)^2$, where
+a vector square means the bilinear square. The real operator $\LL$ is its
+own distributional transpose. Thus for any compactly supported distribution
+$u$ with $\LL u$ integrable,
+\begin{equation}\label{ann}
+                 \F(\LL u)(z)=0\quad(z\in S_K(Pe_1)\cup S_K(-Pe_1)).
+\end{equation}
+For complex $z$ this is direct distributional pairing: multiply the exponential
+by a cutoff equal to one on a neighborhood of $\supp u$.
+
+Let $s=1-|x|^2$ and $G=(\max(s,0))^4$. Up to order three, the interior
+derivatives vanish on the unit circle, so $\LL G$ contains no boundary
+distribution. In $\B$, direct differentiation gives
+\[
+ \Delta G=48s^2-64s^3,\quad
+ \partial_1^2 G=48x_1^2 s^2-8s^3,\quad
+ \Delta^2G=384-2304s+2304s^2 .
+\]
+Therefore
+\begin{equation}\label{poly}
+ \LL G=384-2304s+(2304+96A+192AB x_1^2)s^2
+          -(128+32B)As^3+A^2s^4.
+\end{equation}
+Since $(128+32B)^2/(4A)\le16$, completing the square in
+$As^2-(128+32B)s$ yields
+\[
+ \LL G\ge384-2304s+(2304+80A)s^2>300
+\]
+by $A\ge256$. An upper bound is $C=384+2304+96A+192AB+A^2$.
+Take
+\[
+             f_0=\LL G/(2C),\qquad \delta=150/C.
+\]
+It is supported in $\overline{\B}$, with $\delta\le f_0\le 1/2$ in $\B$
+and both complex zero circles in \eq{ann}. It is not yet an indicator.

@@ -1,0 +1,46 @@
+\clearpage
+\section*{Independent check: the transfer by duality}
+This optional argument obtains a bounded measurable collar correction,
+which suffices since Section 5 uses only cell integrals. It avoids choosing
+a fundamental solution. Keep the radii of Lemma~\ref{transfer} and put
+$U=\{b'<|x|<b''\}$. For any real smooth solution of $\LL v=0$ on
+a neighborhood of $\overline{\B_{b''}}$,
+\begin{equation}\label{obs}
+ \|\nabla v\|_{L^\infty(\B_b)}\le C_1\|v\|_{L^1(U)} .
+\end{equation}
+
+Here are details of the interior estimate used to prove \eq{obs}.
+For compactly supported smooth $w$, the fourth-order symbol of $\LL$
+has modulus at least $|\xi|^4/2$ for sufficiently large real $|\xi|$.
+The Fourier definition of the Sobolev norm therefore gives, for each
+integer $j$,
+\[
+ \|w\|_{H^{j+1}}\le C_j(\|\LL w\|_{H^{j-3}}+\|w\|_{H^j}).
+\]
+Take $w=\chi v$ for a smooth interior cutoff. Then $\LL w=[\LL,\chi]v$
+uses at most three derivatives of $v$ with smooth compact coefficients.
+The right side is controlled by the $H^j$ norm with a slightly larger
+cutoff equal to one around $\supp\chi$, by the product rule and duality
+for negative orders. Starting with $H^{-2}$, controlled by the $L^1$
+norm since $(1+|\xi|^2)^{-1}\in L^2(\R^2)$, iteration gives all interior
+Sobolev bounds by $\|v\|_{L^1(\B_{b''})}$. Thus boundedness of this last
+norm gives smooth subsequential compactness on smaller disks by Sobolev
+embedding and a diagonal argument.
+
+If the $L^1$ norm on $\B_{b'}$ were not bounded by a constant times that on
+$U$, one could normalize the former to one and send the latter to zero.
+The smooth interior limit would have norm one on $\B_{b'}$ but vanish on
+$U$. This is impossible: $Q_-v$ for the limit solves $Q_+(Q_-v)=0$
+and vanishes on $U$, so is zero throughout, and then so is $v$.
+Both continuations reduce by the exponential conjugations in Section 3
+to the homogeneous Helmholtz equation and hence to harmonic analyticity.
+Combining the resulting norm comparison and the interior estimate proves
+\eq{obs}.
+
+By the zero cell integrals,
+$|\int gv|\le\pi d C_1\|v\|_{L^1(U)}$. On restrictions of these solutions
+to $U$, the functional $v\mapsto-\int gv$ therefore extends by real
+Hahn--Banach to all of $L^1(U)$ with the same bound. Its representative
+$e\in L^\infty(U)$ has norm at most $\pi d C_1$. Extend it by zero.
+Taking the real and imaginary parts of every exponential in \eq{ann}
+shows $\F(g+e)=0$ simultaneously on both circles.

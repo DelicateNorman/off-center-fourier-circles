@@ -1,0 +1,47 @@
+\clearpage
+\section{Exact cell masses with channels of positive width}
+Number the radial bands consecutively across all steps. Their seams
+accumulate only at radius one. In any band with radial range $[a,b]$ take
+$M$ equal-angle sectors of width $h=2\pi/M$, based at angle zero. Use powers
+of two $M\ge4$, at least twice the preceding count. Take $b-a$ and $h$
+at most half the mesh size; this controls Euclidean diameter by a radial
+segment followed by an arc. Each step requires only finitely many bands.
+Every midpoint angle used in a previous band is an edge of the current grid.
+
+Within this band use area coordinates
+\[
+       t=\frac{|x|^2-a^2}{b^2-a^2},\qquad
+       u=\frac{\arg x-\theta_{\rm left}}h,\qquad 0\le t,u\le1
+\]
+on each cell, with the angular coordinate unwrapped there. Area is constant
+times $\dd t\,\dd u$. For a cell $C$ at step $j$ the prescribed fraction of
+void is $w_C=1-|C|^{-1}\int_C f_{j-1}\dd x$. Set $\tau=\delta/16$.
+By \eq{range}, $8\tau\le w_C\le1-8\tau$.
+
+\paragraph{Continuing old channels.}
+For every midpoint angle from a previous band, reserve a closed void strip
+through the whole band centered at that angle. Use a common angular
+half-width $\eta>0$ less than $\tau h$ and less than half the smallest
+angular half-width of the blocked intervals on the preceding outer seam.
+There are finitely many, and the first band has no old channels.
+Thus these strips are disjoint, and at their lower ends they lie inside
+the old blocked intervals. Within a cell they occupy edge strips, of total
+fraction $b_C\le2\tau$.
+
+\paragraph{Starting a new channel in each cell.}
+Remove the closed block
+\begin{equation}\label{block}
+  \tau\le t\le1,\qquad |u-1/2|\le d_C/2,\qquad
+  d_C=\frac{w_C-b_C}{1-\tau}.
+\end{equation}
+It has positive width, and $d_C\le(1-8\tau)/(1-\tau)<1-2\tau$.
+It is separated from every old strip, from the lower seam and from
+neighboring new blocks. The exact void fraction is
+$b_C+(1-\tau)d_C=w_C$, proving \eq{mass}. This block is centered at
+the cell midpoint angle and reaches the outer seam. All blocked intervals
+there are pairwise separated, with positive half-widths. This reestablishes
+the induction for the next band.
+
+Declare all closed strips and blocks to be void, including their seams.
+Write $D_0$ for $\B$ minus their union. It agrees a.e. on each $A_j$
+with the material described by $m_j$.

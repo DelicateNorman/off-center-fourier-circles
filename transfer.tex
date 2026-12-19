@@ -1,0 +1,48 @@
+\clearpage
+\section{Moving a rounding error into an outer collar}
+
+Let $\B_t$ denote the open disk of radius $t$ about zero.
+\begin{lem}\label{transfer}
+Fix $0<b<b'<b''<1$ and $\epsilon>0$. There is a mesh size $d>0$ with
+the following property. Let $g$ be real, $|g|\le1$, supported in
+$\overline{\B_b}$, and have integral zero on each cell of a finite partition
+of its supporting region into measurable cells of diameter at most $d$
+(up to null sets). Then there exists a real smooth $e$ supported in
+$b'\le|x|\le b''$ with $\|e\|_\infty\le\epsilon$ such that
+\[
+              \F(g+e)=0\quad\text{on }S_K(Pe_1)\cup S_K(-Pe_1).
+\]
+The cells need only cover the set where $g$ is nonzero up to a null set;
+take them inside $\overline{\B_b}$.
+\end{lem}
+
+\begin{proof}
+Choose a real smooth cutoff $\eta$, identically one on $\B_{b'}$ and
+zero outside $\B_{b''}$. For $E$ in Lemma~\ref{inverse} we have
+$\LL(E*g)=g$ on $\B$ in distributions. Set
+\[
+       e=\LL(\eta(E*g))-g .
+\]
+Inside $\B_{b'}$ this is zero, and outside $\overline{\B_{b''}}$ it is zero.
+Near the closed collar the kernel and potential are smooth because
+$|x-y|\ge b'-b>0$ there for $y$ in the supporting disk. No surface terms
+are introduced by the smooth cutoff. On the collar,
+\[
+ e(x)=\int_{\B_b} H(x,y)g(y)\dd y,\qquad
+ H(x,y)=\LL_x\big(\eta(x)E(x-y)\big).
+\]
+This kernel has a finite bound $M$ on $|\nabla_y H|$ for $x$ in the closed
+collar and $y\in\overline{\B_b}$. The bound depends only on the cutoff,
+the fixed operator and the radii. Subtract $H(x,y_C)$ using one point $y_C$
+in each nonempty cell $C$. Its contribution to the integral on $C$ is zero.
+The segment between the two arguments lies in the supporting disk, hence
+\[
+ |e(x)|\le M d\int_{\B_b}|g|\dd y\le \pi M d .
+\]
+One can take $d=\epsilon/(\pi(1+M))$. Finally, $g+e$ is $\LL$ of a
+compactly supported distribution, so \eq{ann} applies.
+\end{proof}
+
+Only the error \emph{in the outer collar} has to be small. Inside the region
+being rounded it can be of order one. The potential is cut off only on
+the outside: a further inner cutoff could change earlier layers.

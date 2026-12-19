@@ -1,0 +1,37 @@
+$ python3 -B algebra.py
+Cartesian seed, 10 boundary jets, scaled symbol and lower bound 28992/89
+14 successive radial cancellations and both phase conjugations passed
+Negative controls: fourth jet is not zero; opposite sign changes symbol
+
+$ python3 -B bands.py
+tau 1/80 cells 4 old 0 voids 4 least gap 19/632
+tau 1/80 cells 8 old 4 voids 12 least gap 521/101120
+tau 1/80 cells 32 old 12 voids 44 least gap 521/404480
+rejected: shifted ray - center and nesting
+rejected: zero width - nonpositive or wrapped
+rejected: lost strip - lost channel
+rejected: undersized block - wrong area
+rejected: collision - collision
+tau 1/80 cells 64 old 44 voids 108 least gap 267/404480
+tau 1/80 cells 128 old 108 voids 236 least gap 407/1213440
+tau 1/80 cells 512 old 236 voids 748 least gap 151/1820160
+tau 1/80 cells 1024 old 748 voids 1772 least gap 919/21841920
+tau 1/100000000000 cells 4 old 0 voids 4 least gap 8333333333/266666666664
+tau 1/100000000000 cells 8 old 4 voids 12 least gap 216666666667/53333333332800000000000
+tau 1/100000000000 cells 32 old 12 voids 44 least gap 216666666667/213333333331200000000000
+rejected: shifted ray - center and nesting
+rejected: zero width - nonpositive or wrapped
+rejected: lost strip - lost channel
+rejected: undersized block - wrong area
+rejected: collision - collision
+tau 1/100000000000 cells 64 old 44 voids 108 least gap 1000000000001/1919999999980800000000000
+tau 1/100000000000 cells 128 old 108 voids 236 least gap 1525000000001/5759999999942400000000000
+tau 1/100000000000 cells 512 old 236 voids 748 least gap 1131250000001/17279999999827200000000000
+tau 1/100000000000 cells 1024 old 748 voids 1772 least gap 1721875000001/51839999999481600000000000
+3544 cell masses exact; 10 bad constructions rejected
+
+Proposal checker (separate, version in validation.md)
+Yu baseline identical: 1345 bytes
+[1, 0] INCONCLUSIVE width=4 S=231 P=396
+[0, 1] INCONCLUSIVE width=4 S=255 P=252
+['3/5', '4/5'] INCONCLUSIVE width=28/5 S=2403/5 P=374604/625

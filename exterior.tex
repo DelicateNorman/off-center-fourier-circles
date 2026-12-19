@@ -1,0 +1,87 @@
+\clearpage
+\section{A different obstruction when the exterior is connected}
+
+This section is independent of the construction. We use real centers
+$a\in\R^2$, $|a|<\kappa$, and a common radius $\kappa$. Call a center
+admissible for a given $D$ if $F_D=0$ on $S_\kappa(a)$.
+
+\begin{prop}\label{orth}
+Suppose $D$ is bounded and open, $\partial D$ has zero area, and
+$\R^2\setminus\overline D$ is connected. For distinct admissible centers
+$a,b$, $F_D(a-b)=0$: the incident exponentials are orthogonal in $L^2(D)$.
+For any nonzero admissible $a$,
+\[
+ F_D(2a)=0,\qquad (a_2,-a_1)\cdot\nabla F_D(2a)=0 .
+\]
+In particular the width parallel to $a$ must exceed $\pi/(2|a|)$.
+\end{prop}
+
+\begin{proof}
+Let $V_a=e^{\ii a\cdot x}$, $\gamma_a=\kappa^2-|a|^2$, and $H=\Delta+\kappa^2$.
+First we claim that there is $w_a\in H^2(\R^2)$ with
+\begin{equation}\label{support}
+ H w_a=\1_D V_a,\qquad w_a=0\ \text{a.e. outside } D .
+\end{equation}
+Indeed on the real Fourier plane the numerator in
+\[
+              \F w_a(\xi)=\frac{F_D(\xi+a)}{\kappa^2-|\xi|^2}
+\]
+vanishes at $|\xi|=\kappa$. It is locally Lipschitz, so the quotient is
+bounded there by radial comparison. Away from a large disk the multiplier
+decays quadratically, and the numerator belongs to $L^2$. Plancherel
+gives the required $H^2$ solution.
+
+For clarity, such a solution must vanish outside any sufficiently large
+disk. It solves the homogeneous Helmholtz equation in the open exterior
+and is analytic there, as $e^{\kappa t}w_a(x)$ is harmonic in $(x,t)$.
+For each angular Fourier coefficient $u_m(r)$ outside a large disk, put
+$v(r)=\sqrt r\,u_m(r)$. Then $v,v'\in L^2(\dd r)$ there, by polar
+integration of $|w_a|^2+|\nabla w_a|^2$, and
+\[
+ v''+\left(\kappa^2+\frac{1/4-m^2}{r^2}\right)v=0 .
+\]
+Thus $J=|v'|^2+\kappa^2|v|^2$ satisfies $|J'|\le C_m J/r^2$. If ever
+positive it stays bounded below by a positive constant to infinity,
+contradicting integrability. All modes vanish. Analytic continuation through
+the connected exterior and the null boundary prove \eq{support}. First
+derivatives also vanish a.e. off $D$.
+
+\clearpage
+Let $X$ be either coordinate derivative or $x_1\partial_2-x_2\partial_1$.
+It commutes with $H$ and is skew for the bilinear integral without conjugation.
+For any admissible $a,b$ (now allowing equality),
+\[
+ 0=\int_{\R^2} (H w_a)X w_b+(H w_b)X w_a\,\dd x.
+\]
+For compactly supported smooth functions this follows by transposing both
+operators; for our $H^2$ functions use mollification in a fixed large disk.
+Using \eq{support}, the first term is
+\[
+ \int_{\R^2} V_a Xw_b\,\dd x
+ =-\int_{\R^2}w_b XV_a\,\dd x
+ =-\frac1{\gamma_a}\int_D V_b XV_a\,\dd x,
+\]
+since $H XV_a=\gamma_a XV_a$ and $w_b$ has compact support.
+Coordinate derivatives therefore give
+\[
+       (a/\gamma_a+b/\gamma_b) F_D(a+b)=0.
+\]
+Reflection makes $-b$ admissible whenever $b$ is admissible. The map
+$a\mapsto a/\gamma_a$ is injective on the open disk by strict increase of
+the radial factor $r/(\kappa^2-r^2)$. This proves the pair assertion.
+Taking $a=b\ne0$ first with translations and then with the rotation gives
+the two identities at $2a$.
+
+If $2|a|$ times the parallel width were at most $\pi$, translating the
+midpoint of the projected interval to zero would make the real part of the
+integrand at $2a$ strictly positive throughout the open domain, a contradiction.
+\end{proof}
+
+\paragraph{A test distinguishing the two problems.}
+Take $\kappa=1$ and $c=(1/100,0)$. Theorem~\ref{main} gives a domain
+in a disk of radius $R<17$. Throughout it $|2c\cdot x|<0.34$, hence
+$\operatorname{Re} F_D(2c)>0$. The domain has both complex zero circles
+but fails the extra necessary condition. Its boundary is null, so the
+failure is consistent precisely with the missing exterior connectivity
+in Proposition~\ref{orth}. In particular \eq{support} cannot hold for that
+center, even though the Fourier quotient gives a whole-space $H^2$ solution.

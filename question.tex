@@ -1,0 +1,50 @@
+\thispagestyle{plain}
+\noindent{\sffamily\small\color{sea} INVERSE SCATTERING \quad / \quad FOURIER ANALYSIS \quad / \quad 19 DECEMBER 2026}\par
+\medskip
+{\raggedright\noindent\LARGE\bfseries\color{ink}
+Off-center Fourier zero circles for\\ simply connected planar domains\par}
+\medskip
+\noindent Xinglang Zhang (Independent Researcher) \quad and \quad Zhiqing Cui (HKUST)\\
+{\small Equal solver contributions (50\% each), including supervision and computing resources.}
+\bigskip
+
+\noindent\textbf{Abstract.}
+We give an affirmative answer to the off-center Fourier question of
+Hovsepyan and Vogelius for bounded simply connected open sets, with no
+boundary smoothness condition. In fact every circle strictly enclosing the
+origin admits an example. We first construct a positive density using an
+elliptic operator whose symbol vanishes on the circle and its reflection.
+We then replace this density, annulus by annulus, by a single indicator.
+Exact cell masses allow the error to be transferred to an outer collar while
+keeping the whole complex zero set. Narrowing channels ensure simple
+connectivity. The examples are regular open sets. Their boundaries are not
+Lipschitz and the complement of their closure is disconnected.
+
+\section{Question and answer}
+For a bounded measurable set $D\subset\R^2$ put
+\[
+ F_D(z)=\int_D e^{\ii x\cdot z}\dd x,\quad z\in\C^2,\qquad
+ S_\kappa(c)=\{z\in\C^2:(z-c)\cdot(z-c)=\kappa^2\},
+\]
+with a bilinear dot product. The question is \cite[Eq.~(2.1)]{HV} in the range
+specified in Huai-Ming Yu's Physics Commons proposal \cite{Yu}.
+
+\begin{thm}\label{main}
+Let $c\in\R^2$ and $0<|c|<\kappa$. There exists a nonempty bounded simply
+connected open set $D\subset\R^2$ such that $D=\Int\overline D$ and
+\[
+                         F_D(z)=0\qquad(z\in S_\kappa(c)).
+\]
+One can take $D$ contained in the disk of radius
+$16\kappa^2/(\kappa^2-|c|^2)^{3/2}$ about the origin.
+\end{thm}
+
+The distinction between $\R^2\setminus D$ and
+$\R^2\setminus\overline D$ is essential here. We establish a Fourier identity,
+not a sufficient condition for physical nonscattering at this boundary.
+We do not resolve the question for Lipschitz or Jordan domains.
+
+For comparison, when $|c|\ge\kappa$ one may take a real $y$ perpendicular to
+$c$ with $|y|^2=|c|^2-\kappa^2$. Then $\ii y\in S_\kappa(c)$, whereas
+$F_D(\ii y)>0$ for any nonempty bounded open set, as in \cite[Theorem 3.1]{HV}.
+Thus the strict interior condition is sharp for the stated class.

@@ -1,0 +1,53 @@
+\clearpage
+\section{Connectivity and the limit}
+
+\paragraph{Material paths.}
+The closed obstacles form a locally finite family in $\B$, so $D_0$ is open.
+It contains a disk about zero, since the first band has no old channels and its
+blocks start at positive radius. In each band all its own obstacles extend to
+the upper seam. Consider a material point above the lower seam, possibly on
+the upper seam. It can move radially inward to the region $0<t<\tau$
+without obstruction (if already there, stay there). Obstacles on the next
+band's inner seam add no restriction at the upper seam, by nesting.
+
+In this inner region only old strips are present. Each angular gap between
+consecutive old strips contains the corresponding nonempty gap between the
+wider blocked intervals at the preceding outer seam. Indeed these two lists
+have the same ordered centers, and the strips are strictly narrower. Move
+angularly in the current gap into the preceding gap, and cross the seam
+radially. All chosen angles can be interior to the gaps. A point initially
+on a seam can be treated in the preceding band. Repeating through finitely
+many bands gives a path to zero, so $D_0$ is connected.
+
+\paragraph{Void paths.}
+From any point of any closed block or strip one can move to its center
+angle and then outward radially, keeping that angle through all future
+bands, up to the unit circle. This is an actual closed radial segment since
+the outer circle itself is outside $D_0$. Thus the complement of $D_0$
+in the Riemann sphere is connected. The planar criterion for simple
+connectivity now applies. Equivalently, every simple polygonal loop in
+$D_0$ contains only points of $D_0$ in its bounded interior, since a
+complementary point there could not reach infinity. The loop therefore
+contracts there together with its interior, by polygon triangulation.
+Any loop is homotopic within the open set to a polygonal loop in general
+position by uniform approximation at less than its positive distance
+from the complement. Splitting at its finitely many crossings reduces
+contraction to the simple polygonal case.
+
+\paragraph{Regular openness.}
+Every point of the complement belongs either to the exterior including
+the outer circle, or to one of the closed obstacles. In both cases it
+is a limit of interior points of the complement. This proves
+$D_0=\Int\overline{D_0}$. The boundary lies in the outer circle and a countable
+union of line segments and arcs, so has zero area.
+
+\paragraph{Exact Fourier cancellation.}
+Since no rounded annulus is changed again,
+\[
+ \|f_j-\1_{D_0}\|_1\le\pi(1-r_j^2)\longrightarrow0.
+\]
+At each complex $z$, the transform error is at most $e^{|\operatorname{Im}z|}$
+times this bound. Hence $F_{D_0}$ vanishes on both scaled complex circles.
+For an orthogonal $O$ taking $p e_1$ to $c$, set $D=R O D_0$.
+Then $F_D(z)=R^2 F_{D_0}(R O^\top z)$ and $R O^\top$
+takes $S_\kappa(c)$ onto $S_K(Pe_1)$. This proves Theorem~\ref{main}.

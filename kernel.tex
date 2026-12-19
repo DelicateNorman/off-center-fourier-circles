@@ -1,0 +1,48 @@
+\clearpage
+\section{A local inverse away from the outer boundary}
+
+\begin{lem}\label{inverse}
+There is a real locally integrable $E$, smooth on $0<|x|<3$, such that
+$\LL E=\delta_0$ in $|x|<3$. Here $\delta_0$ is unit point mass.
+\end{lem}
+\begin{proof}
+We give the construction to specify both signs and the local scope of the
+inverse. For $r>0$ put
+\[
+ h(r)=\frac{1}{2\pi}\sum_{m=0}^\infty
+      \frac{(-K^2/4)^m}{(m!)^2}r^{2m}(\log r-H_m),\qquad
+ H_0=0,\quad H_m=\sum_{j=1}^m\frac1j .
+\]
+The factorial denominator gives smooth convergence on compact subintervals
+of $(0,\infty)$. For $m\ge1$ the Laplacian of the radial factor is
+\[
+ \Delta\{r^{2m}(\log r-H_m)\}
+   =4m^2 r^{2m-2}(\log r-H_{m-1}).
+\]
+Hence $(\Delta+K^2)h=0$ away from zero. At zero
+$h=(\log r)/(2\pi)+O(r^2(1+|\log r|))$ with
+$2\pi r h'(r)\to1$. Integrating by parts outside a shrinking disk gives
+$(\Delta+K^2)h=\delta_0$ on $\R^2$: the derivative term gives the value
+of the test function at zero, and the term involving $h$ times the test
+function's derivative is $O(r|\log r|)$.
+
+Since $Q_\pm=e^{\mp\ii P x_1}(\Delta+K^2)e^{\pm\ii P x_1}$, take
+$h_\pm=e^{\mp\ii P x_1}h$. Let $\psi$ be real, smooth, compactly supported,
+and identically one in $|x|\le 4$. Define
+\[
+ E=\operatorname{Re}\big(h_+*(\psi h_-)\big).
+\]
+The convolution is locally integrable by Fubini since one factor is compactly
+supported and both are locally integrable. Applying $Q_+$ before taking real
+parts gives $\psi h_-$; applying $Q_-$ next gives $\delta_0$ in $|x|<3$.
+The product $\LL$ is real, so taking real parts preserves the identity.
+
+For smoothness near any nonzero $x_0$, separate the integration variable
+$y$ near $0$ from its complement by a smooth cutoff supported in
+$|y|<|x_0|/3$. In the first integral $h_+(x-y)$ is smooth for $x$ near
+$x_0$. In the second the factor involving $h_-(y)$ is smooth and compactly
+supported, so all derivatives can be put there. This proves the assertion.
+\end{proof}
+
+The local identity suffices: two points in $\B$ differ by a vector of length
+less than two. No behavior at infinity or radiation condition is needed.
